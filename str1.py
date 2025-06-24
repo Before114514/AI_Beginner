@@ -131,63 +131,119 @@
 
 
 
-########################################################
-#########################################
-####                 if 判断
-age = input("请输入你的年龄：\n")         #注意：此处age为str
-if int(age) < 18:                          #必须要有":"
-    print('未成年不得上网！')
-else:
-    print("Welcome!")
-
-
-
-
-##   比较运算符
-## “==、！=、>、<、>=、<=”
-#注意：比较运算符最终输出只有两个——True、False
-
-##   逻辑运算符
-## "and、or、not"
-s = int(age)
-if s < 18 and s > 10:
-    print("滚去学习！")
-
-
-
-
-## if-else
+# ########################################################
+# #########################################
+# ####                 if 判断
 # age = input("请输入你的年龄：\n")         #注意：此处age为str
 # if int(age) < 18:                          #必须要有":"
 #     print('未成年不得上网！')
-# else:                                   #else后不能加任何条件
+# else:
 #     print("Welcome!")
+#
+#
+#
+#
+# ##   比较运算符
+# ## “==、！=、>、<、>=、<=”
+# #注意：比较运算符最终输出只有两个——True、False
+#
+# ##   逻辑运算符
+# ## "and、or、not"
+# s = int(age)
+# if s < 18 and s > 10:
+#     print("滚去学习！")
+#
+#
+#
+#
+# ## if-else
+# # age = input("请输入你的年龄：\n")         #注意：此处age为str
+# # if int(age) < 18:                          #必须要有":"
+# #     print('未成年不得上网！')
+# # else:                                   #else后不能加任何条件
+# #     print("Welcome!")
+#
+#
+# ## if-elif                    #多个条件，只要某一层条件满足即停止
+# if s < 18:
+#     print("aaa")
+# elif s > 18:
+#     print("bbb")
+# elif s < 25:
+#     print("ccc")
+# else:
+#     print("ddd")
+#
+#
+# ## if嵌套
+# if s < 18:
+#     if s > 10:
+#         print("eee")
+#     else:
+#         print("fff")
+# else:
+#     if s < 25:
+#         print("ggg")
+#     else:
+#         print("hhh")
 
 
-## if-elif                    #多个条件，只要某一层条件满足即停止
-if s < 18:
-    print("aaa")
-elif s > 18:
-    print("bbb")
-elif s < 25:
-    print("ccc")
-else:
-    print("ddd")
+####################################################
+##############          while循环
+# i = 0
+# while i <= 5:
+#     print("Welcome!")
+#     i = i + 1               #必须要对循环变量进行控制，否则死循环
+                            #死循环：While True
 
+#应用：计算1-100的和
+# i = 1
+# sum = 0
+# while i <= 100:
+#     sum = i + sum
+#     i = i + 1
+# print(sum)
 
-## if嵌套
-if s < 18:
-    if s > 10:
-        print("eee")
-    else:
-        print("fff")
-else:
-    if s < 25:
-        print("ggg")
-    else:
-        print("hhh")
+#####         While循环嵌套
+# i = 1                    #外循环变量
+# while i <= 5:
+#     print(i)
+#     i = i + 1
+#     j = 1                #内循环变量，每进行一次外循环都需初始化内循环变量！
+#     while j <= 3:
+#         print(j)
+#         j = j + 1
 
+#####################################################
+##########               for循环
+##主要用于取值、取字符——遍历
+# str = "sdascfvdsaf"
+# for i in str:               #i为临时变量，可随便写
+#     print(i)
+#
+#
+# ## range(start,stop,step)函数
+# # range(1,6)——默认步长1，且包前不包后，即1、2、3、4、5
+# # range(5)——默认从0开始，即0、1、2、3、4
+# for i in range(1,6):
+#     print(i)
 
+##应用：利用for循环计算1-100和
+# sum = 0
+# for i in range(1,101):
+#     sum = sum + i
+# print(sum)
+
+####              break and continue
+## break——中途退出结束整个循环
+## continue——结束当前循环，进入下一循环
+##注意：循环嵌套时尤为注意break、continue位于哪一层
+
+for i in range(1,5):
+    if i == 3:
+        # break
+        continue
+    print(i)
 
 
 
