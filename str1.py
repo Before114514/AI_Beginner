@@ -16,6 +16,7 @@
 # num3 = "aaa"
 # print(num3)
 #
+from sympy.physics.units import length
 
 ##################################################
 
@@ -238,12 +239,81 @@
 ## break——中途退出结束整个循环
 ## continue——结束当前循环，进入下一循环
 ##注意：循环嵌套时尤为注意break、continue位于哪一层
+#
+# for i in range(1,5):
+#     if i == 3:
+#         # break
+#         continue
+#     print(i)
 
-for i in range(1,5):
-    if i == 3:
-        # break
-        continue
-    print(i)
+########################################################################################
+
+
+########## 字符串运算 ###################
+## 1、字符串拼接： “+”
+# n1 = 'aaaa'
+# n2 = 'bbbb'
+# print(n1+n2)          ## aaaabbbb
+# print(n1,n2,sep='')      #效果等价
+
+## 2、重复输出： ‘*’
+# n3 = 'ccc'
+# print(n3*3,sep='\n')    ##ccccccccc  固定格式，sep无用
+# print(f"{n3}\n"*3)     ##成功输出3行ccc
+
+## 3、成员运算符——检查字符串中是否包含某个子字符串
+# print(type(range(1,3)))           ##<class 'range'>
+
+# in——包含返回True，不包含返回False
+# # not in
+# print('b' in n2)            #True
+# print('bc' in n2)           #False
+
+
+## 4、下标、索引
+#格式：name[数字] 从左往右从0开始
+n4 = 'sdakdadk'
+# print(n4[0])         #开头S
+# print(n4[-1])        #末尾k   从右往左下标从-1、-2...
+# print(n4[len(n4)-1]) #末尾k
+
+## 5、切片——截取字符串中的某个部分
+#格式：name[start:end:step]  且包前不包后！！！与range函数类似
+# print(n4[1:4:2])  #dk
+# print(n4[1:4])  #dak   n4[1]、n4[2]、n4[3]
+# print(n4[2:])   #akdadk  截到底
+# print(n4[:5])   #sdakd   截到n4[4]
+
+#倒序
+print(n4[-1:])  #k 默认step = +1
+print(n4[:-1])  #sdakdad 依然包前不包后
+print(n4[-1:-5]) #无输出，原因：step默认+1，其绝对值表示切取间隔，正负代表方向（正-从右往左；负-从左往右）
+print(n4[-1:-5:-1])  #kdad
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
