@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="696a3bd1-08e3-4ae4-b469-f02e6d685252" name="更改" comment="syntax_name3_circulation(while&amp;for)">
+    <list default="true" id="696a3bd1-08e3-4ae4-b469-f02e6d685252" name="更改" comment="syntax_str_index2">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/str1.py" beforeDir="false" afterPath="$PROJECT_DIR$/str1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/str2.py" beforeDir="false" afterPath="$PROJECT_DIR$/str2.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -68,7 +67,7 @@
     &quot;Python.str1.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -162,6 +161,7 @@
       <workItem from="1750769737030" duration="326000" />
       <workItem from="1750770315249" duration="4625000" />
       <workItem from="1762943473035" duration="5958000" />
+      <workItem from="1763045090284" duration="1336000" />
     </task>
     <task id="LOCAL-00001" summary="syntax_name">
       <option name="closed" value="true" />
@@ -243,7 +243,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="master" />
+                        <option value="feature" />
                       </list>
                     </value>
                   </entry>
@@ -278,6 +278,6 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/py_test1$main.coverage" NAME="main Coverage Results" MODIFIED="1762945069693" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/py_test1$str1.coverage" NAME="str1 Coverage Results" MODIFIED="1762950348516" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/py_test1$str1.coverage" NAME="str1 Coverage Results" MODIFIED="1763046387794" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

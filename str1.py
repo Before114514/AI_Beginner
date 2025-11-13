@@ -272,7 +272,7 @@ from sympy.physics.units import length
 
 ## 4、下标、索引
 #格式：name[数字] 从左往右从0开始
-n4 = 'sdakdadk'
+# n4 = 'sdakdadk'
 # print(n4[0])         #开头S
 # print(n4[-1])        #末尾k   从右往左下标从-1、-2...
 # print(n4[len(n4)-1]) #末尾k
@@ -285,26 +285,56 @@ n4 = 'sdakdadk'
 # print(n4[:5])   #sdakd   截到n4[4]
 
 #倒序
-print(n4[-1:])  #k 默认step = +1
-print(n4[:-1])  #sdakdad 依然包前不包后
-print(n4[-1:-5]) #无输出，原因：step默认+1，其绝对值表示切取间隔，正负代表方向（正-从右往左；负-从左往右）
-print(n4[-1:-5:-1])  #kdad
+# print(n4[-1:])  #k 默认step = +1
+# print(n4[:-1])  #sdakdad 依然包前不包后
+# print(n4[-1:-5]) #无输出，原因：step默认+1，其绝对值表示切取间隔，正负代表方向（正-从右往左；负-从左往右）
+# print(n4[-1:-5:-1])  #kdad
+
+
+
+## 6、字符串其他应用
+# find(子字符串，起始位置下标，结束位置下标）——用于在指定范围内查询，若有返回子字符串开头下标，若无返回-1
+##注意：指定范围包前不包后！！！
+n5 = 'sjadbjkabdnk'
+# print(n5.find('ad'))          #2     起始位置下标，结束位置下标可省略
+# print(n5.find('ad',3,9))      #-1
+#
+#
+# # index(子字符串，起始位置下标，结束位置下标）——用法与find类似，区别在于若无直接报错
+# # count(子字符串，起始位置下标，结束位置下标）——返回子字符串在母字符串中出现次数
+# print(n5.count('d',1,12))   # 2
+#
+#
+# # startswith(子字符串，起始位置下标，结束位置下标)——判断母字符串是否以某个字符串开头，是返回True，否返回False
+# print(n5.startswith('ba'))   #False
+# # endswith(子字符串，起始位置下标，结束位置下标)——判断母字符串是否以某个字符串结尾，是返回True，否返回False
+# print(n5.endswith('nk'))     #True
+#
+#
+# # isupper()——用于检测字符串中字母是否都为大写，是返回True，否返回False
+# print(n5.isupper())       #False
+# # islower()——同理，用于检测是否都为小写
 
 
 
 
+# replace(旧，新，替换次数)——替换
+n6 = '好好学习'
+print(n6.replace('好','天'))      #天天学习     替换次数可省略，默认全部替换！！！
+print(n6.replace('好','天',1))  #天好学习
 
 
+# split(分隔符，分割次数)——指定分隔符切割字符串，并以列表返回
+print(n6.split('好'))    #['', '', '学习']
+print(n6.split('好',1))   #['', '好学习']  分割次数可省略。默认全部分隔
+print(n6.split('h'))    #['好好学习']   若分隔符不在母字符串内，则以列表返回母字符串
 
 
-
-
-
-
-
-
-
-
+# capitalize()——仅把字符串首字母转化为大写
+print(n5.capitalize())          #Sjadbjkabdnk
+# lower()——把字符串所有字母转化为小写
+print('JASB'.lower())   #jasb
+# upper()——把字符串所有字母转化为大写
 
 
 
