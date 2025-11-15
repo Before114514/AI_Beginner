@@ -317,24 +317,147 @@ n5 = 'sjadbjkabdnk'
 
 
 
-
-# replace(旧，新，替换次数)——替换
-n6 = '好好学习'
-print(n6.replace('好','天'))      #天天学习     替换次数可省略，默认全部替换！！！
-print(n6.replace('好','天',1))  #天好学习
-
-
-# split(分隔符，分割次数)——指定分隔符切割字符串，并以列表返回
-print(n6.split('好'))    #['', '', '学习']
-print(n6.split('好',1))   #['', '好学习']  分割次数可省略。默认全部分隔
-print(n6.split('h'))    #['好好学习']   若分隔符不在母字符串内，则以列表返回母字符串
+#
+# # replace(旧，新，替换次数)——替换
+# n6 = '好好学习'
+# print(n6.replace('好','天'))      #天天学习     替换次数可省略，默认全部替换！！！
+# print(n6.replace('好','天',1))  #天好学习
 
 
-# capitalize()——仅把字符串首字母转化为大写
-print(n5.capitalize())          #Sjadbjkabdnk
-# lower()——把字符串所有字母转化为小写
-print('JASB'.lower())   #jasb
+# # split(分隔符，分割次数)——指定分隔符切割字符串，并以列表返回
+# print(n6.split('好'))    #['', '', '学习']
+# print(n6.split('好',1))   #['', '好学习']  分割次数可省略。默认全部分隔
+# print(n6.split('h'))    #['好好学习']   若分隔符不在母字符串内，则以列表返回母字符串
+#
+#
+# # capitalize()——仅把字符串首字母转化为大写
+# print(n5.capitalize())          #Sjadbjkabdnk
+# # lower()——把字符串所有字母转化为小写
+# print('JASB'.lower())   #jasb
 # upper()——把字符串所有字母转化为大写
+
+#####################################################################################
+########## 列表 ###################
+##定义：记录一组有序项目的数据结构，类似于购物车
+##格式： 列表名 = [元素1，元素2，元素3，....]
+##注意：1、列表中各个元素的数据类型可不同                  ！！！
+#      2、列表索引与字符串类似
+#      3、列表也为可循环对象，可以遍历取值、切片等等        ！！！
+# L1 = [1,2,'dcjk',1.2]
+# print(type(L1))       #<class 'list'>
+# print(L1[0],L1[3])    #1 1.2
+#
+# for i in L1:
+#     print(i)         #1,2,'dcjk',1.2
+
+
+#####列表操作 #####
+##元素添加
+#1、append()——整体追加元素
+# print(L1.append('abcdef'))      #none   说明L1.append('abcdef')这个操作不返回变更后的L1
+# L1.append('abcde')
+# print(L1)              #[1, 2, 'dcjk', 1.2, 'abcde']
+# #注意：append适用于各类型数据！
+#
+# #2、extend()——拆散追加元素
+# L1.extend('abcde')
+# print(L1)             #[1, 2, 'dcjk', 1.2, 'abcde', 'a', 'b', 'c', 'd', 'e']
+# #注意：extend只适用可迭代数据类型！
+#
+# #3、insert()——指定位置插入元素
+# L1.insert(2,'abcde')
+# print(L1)             #[1, 2, 'abcde', 'dcjk', 1.2, 'abcde', 'a', 'b', 'c', 'd', 'e']
+#
+#
+#
+# ##修改元素
+# #直接通过索引进行修改
+# L1[2] = 'A'
+# print(L1)           #[1, 2, 'A', 'dcjk', 1.2, 'abcde', 'a', 'b', 'c', 'd', 'e']
+#
+#
+#
+# ##查询元素
+# #利用in
+# print('vc' in L1)            #False
+
+#注：列表也可以用index、count
+
+
+
+##删除元素
+#del
+# L2 = [1,2,3,'sd']
+# del L2               #删除整个列表
+# print(L2)            #NameError: name 'L2' is not defined
+# del L2[0]
+# print(L2)              #[2, 3, 'sd']
+
+
+
+#pop
+# L2.pop()               #默认删除最后一项
+# print(L2)              #[1, 2, 3]
+
+# L2.pop(2)                #直接按索引删除
+# print(L2)                #[1, 2, 'sd']
+
+
+
+#remove
+#按照元素的值进行删除,若删除项非列表元素则报错
+#注：若元素重复，则默认删除左起第一个
+# L2.remove(1)
+# print(L2)            #[2, 3, 'sd']
+
+
+
+
+
+##列表排序
+#sort()——默认将列表从小到大进行排序，由于涉及到比较故而不适用于多类型的列表
+# L3 = [1,2,3,'sd']
+# # L3.sort()
+# # print(L3)           #TypeError: '<' not supported between instances of 'str' and 'int'
+#
+#
+# #reverse()——将列表倒序
+# L3.reverse()
+# print(L3)   #['sd', 3, 2, 1]
+
+
+
+
+
+
+##列表推导式                      简便但可读性通用性较低，不推荐
+#1、[表达式 for 变量 in 列表/可循环量]
+# for i in range(1,6):
+#     print(i)
+#
+# #等价于
+# [print(i) for i in range(1,6)]
+#
+#
+# #2、[表达式 for 变量 in 列表/可循环量 if条件]
+# #例子：把1-10以内奇数存入列表                 [1, 3, 5, 7, 9]
+# li = []
+# for i in range(1,10):
+#     if i%2 == 1:
+#         li.append(i)
+# print(li)
+#
+# #等价于
+# [li.append(i) for i in range(1,10) if i%2 ==1]
+
+
+
+##列表嵌套
+li2 = [1,2,'df',[6,7,8,'sd']]        #列表内的元素也可以是列表，本质上是多维数组的概念
+print(li2[3][2])               #8    双重索引
+
+
+
 
 
 

@@ -161,7 +161,8 @@
       <workItem from="1750769737030" duration="326000" />
       <workItem from="1750770315249" duration="4625000" />
       <workItem from="1762943473035" duration="5958000" />
-      <workItem from="1763045090284" duration="1336000" />
+      <workItem from="1763045090284" duration="1668000" />
+      <workItem from="1763206252290" duration="5079000" />
     </task>
     <task id="LOCAL-00001" summary="syntax_name">
       <option name="closed" value="true" />
@@ -211,7 +212,15 @@
       <option name="project" value="LOCAL" />
       <updated>1750775467970</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="syntax_str_index2">
+      <option name="closed" value="true" />
+      <created>1763046764791</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1763046764791</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -274,10 +283,11 @@
     <MESSAGE value="syntax_name3_variate&amp;operation" />
     <MESSAGE value="syntax_name3_if" />
     <MESSAGE value="syntax_name3_circulation(while&amp;for)" />
-    <option name="LAST_COMMIT_MESSAGE" value="syntax_name3_circulation(while&amp;for)" />
+    <MESSAGE value="syntax_str_index2" />
+    <option name="LAST_COMMIT_MESSAGE" value="syntax_str_index2" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/py_test1$main.coverage" NAME="main Coverage Results" MODIFIED="1762945069693" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/py_test1$str1.coverage" NAME="str1 Coverage Results" MODIFIED="1763046387794" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/py_test1$str1.coverage" NAME="str1 Coverage Results" MODIFIED="1763211311604" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
