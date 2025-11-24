@@ -691,7 +691,7 @@ def fun1(a,b):
 
 ##2、默认参数——为函数提供默认值，调用函数时可不传递默认参数的值
 ##注意：1、所有的位置参数都必须出现在默认参数前；               顺序很重要！！！
-#      2、有实参时传递实参，无实参时传递默认参数
+#      2、有指定参数值时传递指定参数，无指定时传递默认参数
 #格式：def fun(a,b=2):
 def fun2(a,b=1):
     print(a,b)
@@ -730,8 +730,48 @@ def study():                 #外函数
         print('python')
     course()
 
-study()
+# study()
 
+##作用域——变量生效的范围（全局、局部）
+###全局变量——函数外部定义的变量，在整个文件中都有效
+###局部变量——函数内部定义的变量，仅在函数内部有效
+
+# a = 20
+def fun5():
+    global a,b                  #将局部变量转换为全局变量
+    a = 12
+    print(a)
+def fun6():
+    b = 20
+    print(b)
+# fun5()              #12
+# print(a)            #12
+# fun6()              #20
+
+
+
+
+###匿名函数
+#语法：函数名 = lambda 形参：返回值（表达式）
+##注意：lambda等价于def
+def add(a,b):
+    return a+b
+# print(add(1,3))   #4
+#等价于：
+add = lambda a,b: a+b
+# print(add(1,3))   #4
+
+##lambda的参数形式
+##无参数
+# funa = lambda : "asa"
+##一个参数
+# funa = lambda name: name
+# print(funa('sd'))
+##默认参数
+# funa = lambda name,a=19: (name,a)         #返回值以元组形式
+##关键字参数
+funa = lambda **kwargs : kwargs
+print(funa(name='sajj',age=18))   #{'name': 'sajj', 'age': 18}
 
 
 
