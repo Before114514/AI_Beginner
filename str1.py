@@ -771,7 +771,43 @@ add = lambda a,b: a+b
 # funa = lambda name,a=19: (name,a)         #返回值以元组形式
 ##关键字参数
 funa = lambda **kwargs : kwargs
-print(funa(name='sajj',age=18))   #{'name': 'sajj', 'age': 18}
+# print(funa(name='sajj',age=18))   #{'name': 'sajj', 'age': 18}
 
 
+from functools import reduce
+
+# li2 = [1,2,3,43]
+# def add(x,y):
+#     return (x+y,)            #tuple不能和int算术计算
+# s = reduce(add, li2)         #TypeError: can only concatenate tuple (not "int") to tuple
+#
+# print(s)
+
+
+# print((1,)*5)                 #(1, 1, 1, 1, 1)
+# print((1,)+5)                 #TypeError: can only concatenate tuple (not "int") to tuple
+
+
+
+### 函数拆包
+##定义：对于函数的多个返回值，去掉元组、字典、列表的形式，直接获取数据
+tup = (1,2,3,4)
+#方法一
+# a,b,c,d = tup      #要求变量数与元组长度一致
+# print(a,b,c,d)     #1 2 3 4
+
+#方法二
+tua = (1,2,3,4,5,6)
+a,*b = tua          #先a单独取一个，剩余的全给b
+print(a,b)          #1 [2, 3, 4, 5, 6]    这里*与可变参数*args有异曲同工之妙，本质上类似于指针指向地址
+print(*b)           #2 3 4 5 6
+##注意：这里b是个list，*b表示指向b地址的指针，直接读取了b的数据
+# *c = tua
+# print(c)            #SyntaxError: starred assignment target must be in a list or tuple
+def funb(a,b,*args):
+    print(a,b)                   #1 2
+    print(args,type(args))       #(3, 4, 5, 6) <class 'tuple'>
+
+# funb(1,2,3,4,5,6)    #
+funb(*tua)             #1 2     (3, 4, 5, 6) <class 'tuple'>
 
