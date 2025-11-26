@@ -16,6 +16,8 @@
 # num3 = "aaa"
 # print(num3)
 #
+from typing import final
+
 from sympy.physics.units import length
 
 ##################################################
@@ -797,10 +799,10 @@ tup = (1,2,3,4)
 # print(a,b,c,d)     #1 2 3 4
 
 #方法二
-tua = (1,2,3,4,5,6)
-a,*b = tua          #先a单独取一个，剩余的全给b
-print(a,b)          #1 [2, 3, 4, 5, 6]    这里*与可变参数*args有异曲同工之妙，本质上类似于指针指向地址
-print(*b)           #2 3 4 5 6
+# tua = (1,2,3,4,5,6)
+# a,*b = tua          #先a单独取一个，剩余的全给b
+# print(a,b)          #1 [2, 3, 4, 5, 6]    这里*与可变参数*args有异曲同工之妙，本质上类似于指针指向地址
+# print(*b)           #2 3 4 5 6
 ##注意：这里b是个list，*b表示指向b地址的指针，直接读取了b的数据
 # *c = tua
 # print(c)            #SyntaxError: starred assignment target must be in a list or tuple
@@ -809,5 +811,73 @@ def funb(a,b,*args):
     print(args,type(args))       #(3, 4, 5, 6) <class 'tuple'>
 
 # funb(1,2,3,4,5,6)    #
-funb(*tua)             #1 2     (3, 4, 5, 6) <class 'tuple'>
+# funb(*tua)             #1 2     (3, 4, 5, 6) <class 'tuple'>
+
+
+#################################################################################################
+############  异常、模块、包 #############
+##异常——python检测到错误，解释器无法继续运行，于是出现特殊提示语句
+##     Traceback:追溯程序异常的位置；
+#      xxxError:异常或错误类型
+
+####异常捕获——即使出现异常，程序继续运行
+##1、语法一
+# try:
+#     #可能出现异常的代码
+# except:
+#     #如果出现异常就执行此处代码
+
+# try:
+#    print(a)
+# except Exception as e:      #Exception万能异常，可以捕获任意异常。"as e"就是把异常信息保存至变量e中！
+#     print('有错误！')
+#     print(e)               #name 'a' is not defined       此处e为异常信息！！！
+
+
+##2、语法二
+# try:
+#     #可能出现异常的代码
+# except:
+#     #如果出现异常就执行此处代码
+# else:                                   一般try里的代码无异常时，try和else同步运行！
+#     如果没有捕获到异常就执行此处代码
+
+##3、语法三
+# try:
+#     #可能出现异常的代码
+# except:
+#     #如果出现异常就执行此处代码
+# else:                                   一般try里的代码无异常时，try和else同步运行！
+#     如果没有捕获到异常就执行此处代码
+# finally:                                可单独与try搭配使用
+#     无论try有无异常，最终都会执行此处代码
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
