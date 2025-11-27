@@ -852,13 +852,23 @@ def funb(a,b,*args):
 # finally:                                可单独与try搭配使用
 #     无论try有无异常，最终都会执行此处代码
 
+#####自定义异常
+##步骤：首先创建一个Exception('异常提示信息')对象；然后用raise抛出该对象（异常对象）
+# raise Exception('此处是异常！')             #Exception: 此处是异常！
 
 
+##例题：用户输入密码长度不够6位，就报异常
+def login():
+    pwd = input('请输入您的密码：')
+    if len(pwd) >= 6 :
+        return '密码输入成功！'
+    e = Exception('密码长度不足，请重新输入！！！')
+    raise e
 
-
-
-
-
+try:                               #出现异常后仍确保程序继续运行
+    print(login())
+except Exception as e:
+    print(e)
 
 
 
