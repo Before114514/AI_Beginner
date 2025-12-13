@@ -4,12 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="696a3bd1-08e3-4ae4-b469-f02e6d685252" name="更改" comment="syntax_data_mod_study">
-      <change afterPath="$PROJECT_DIR$/py_test2/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/py_test2/pack1.py" afterDir="false" />
+    <list default="true" id="696a3bd1-08e3-4ae4-b469-f02e6d685252" name="更改" comment="syntax_data_pack_study">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/mod1.py" beforeDir="false" afterPath="$PROJECT_DIR$/mod1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/mod2.py" beforeDir="false" afterPath="$PROJECT_DIR$/mod2.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/str2.py" beforeDir="false" afterPath="$PROJECT_DIR$/str2.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -254,7 +250,8 @@
       <workItem from="1764160451594" duration="3562000" />
       <workItem from="1764243953642" duration="3722000" />
       <workItem from="1764249048400" duration="47000" />
-      <workItem from="1764984425445" duration="8384000" />
+      <workItem from="1764984425445" duration="8892000" />
+      <workItem from="1765600306759" duration="8543000" />
     </task>
     <task id="LOCAL-00001" summary="syntax_name">
       <option name="closed" value="true" />
@@ -392,7 +389,15 @@
       <option name="project" value="LOCAL" />
       <updated>1764249021021</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="syntax_data_pack_study">
+      <option name="closed" value="true" />
+      <created>1764993383350</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1764993383350</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -466,10 +471,11 @@
     <MESSAGE value="syntax_data_func3_unpacking" />
     <MESSAGE value="syntax_data_func3_error" />
     <MESSAGE value="syntax_data_mod_study" />
-    <option name="LAST_COMMIT_MESSAGE" value="syntax_data_mod_study" />
+    <MESSAGE value="syntax_data_pack_study" />
+    <option name="LAST_COMMIT_MESSAGE" value="syntax_data_pack_study" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/py_test1$str2.coverage" NAME="str2 Coverage Results" MODIFIED="1764992565704" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/py_test1$str2.coverage" NAME="str2 Coverage Results" MODIFIED="1765620968927" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/py_test1$main.coverage" NAME="main Coverage Results" MODIFIED="1762945069693" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/py_test1$__init__.coverage" NAME="__init__ Coverage Results" MODIFIED="1764992458100" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/py_test2" />
     <SUITE FILE_PATH="coverage/py_test1$mod2.coverage" NAME="mod2 Coverage Results" MODIFIED="1764985989683" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
