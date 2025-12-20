@@ -159,34 +159,117 @@ def outer(m):
 
 
 ########################### 装饰器 ##############################
-##定义：在不修改原函数代码或调用方式的前提下增加新功能
-def fun1(fn):
-    print('aaa')
-    fn()
-
-def fun2():
-    print('bbb')
-
-fun1(fun2)          #将fun2的功能增添到fun1中
+##定义：在不修改原函数代码或调用方式的前提下增加新功能，本质上还是个闭包函数
+##注意：1、装饰器的原理就是把原有的函数重新定义为以所需添加（被装饰）函数名为参数的闭包；
+#      2、其实质就是把一些固定功能的函数（装饰函数）视为装饰，把新增函数视为被装饰函数，因而将固有函数功能添加进新增函数的过程就是装饰
 
 
+##普通写法：
+# def fun1(fn):
+#     print('aaa')
+#     fn()
+#
+# def fun2():
+#     print('bbb')
+#
+# fun1(fun2)          #将fun2的功能增添到fun1中
+
+##装饰器写法一：标准写法
+#装饰器函数
+# def outer(fn):                    #外层函数，fn为形参，但传入的实值是被装饰函数名（地址）fun1
+#     print('这是外函数!')
+# #既包含原有功能，又包含新功能
+#     def inner():                  #内函数
+#         print('这是内函数!')
+#         #执行被装饰的函数
+#         fn()
+#     return inner
+
+
+#被装饰的函数
+# def fun1():
+#     print('这是被装饰函数！')
+#
+# ot = outer(fun1)
+# ot()
+
+
+##装饰器写法二：语法糖
+#格式：@装饰器函数名
+
+# 装饰器函数
+# def outer(fn):                    #外层函数，fn为形参，但传入的实值是被装饰函数名（地址）fun1
+#     print('这是外函数!')
+# #既包含原有功能，又包含新功能
+#     def inner(a):                  #内函数,一旦有参数要求，则必须在被装饰函数里进行传递
+#         print('这是内函数!')
+#         print('这是内函数参数：',a)
+#         #执行被装饰的函数
+#         fn()
+#     return inner
+#
+# @outer                            #声明了使用语法糖
+# # @outer()                            #TypeError: outer() missing 1 required positional argument: 'fn'
+# #被装饰的函数
+# def fun1():
+#     print('这是被装饰函数！')
+#
+# print(fun1)                    #<function outer.<locals>.inner at 0x000001CB9E2B2660>,
+#                                # 在语法糖里省略，实质为outer(fun1)，返回inner地址
+# fun1(1)                        #实质为outer(fun1)(1) ，即为inner(1),并非标准函数fun1(1)      ！！！！！！！！
+                                #注意：@装饰函数名只对紧随的函数起作用，多个函数时得多次声明！！！
+# def fun2():
+#     print('这是2号函数！')
+#
+# fun2()
+
+
+
+##特殊参数下的装饰器
+
+##被装饰函数带有参数
+# def fun1(*args, **kwargs):                    #*args 元组形式传递          **kwargs 字典形式传递
+#     print(args)
+#     print(kwargs)
+#
+# ##装饰器函数
+# def outer(fn):
+#     def inner(*args, **kwargs):
+#         fn(*args, **kwargs)
+#     return inner
+#
+# print(outer(fun1)(1,2,name = 'jsadaj'))     #(1, 2)       {'name': 'jsadaj'}     None
 
 
 
 
+##多个装饰器
+#第一个装饰器
+def deco1(fn):
+    def inner():
+        print(fn())                  #111好好学习，天天向上！！！222      这里的fn相当于deco2里的inner
+        print(fn)                    #<function deco2.<locals>.inner at 0x000001E0C2D027A0>
+        return 'as'+fn()+'sdsd'
+    return inner
 
+#第二个装饰器
+def deco2(fn):
+    def inner():
+        # print('111'+fn()+'222')
+        print(fn())                 #好好学习，天天向上！！！
+        print(fn)                   #<function fun1 at 0x0000020EF3052700>
+        return '111'+fn()+'222'
+    return inner
 
+@deco1
+@deco2                        #这里两个语法糖等同于 deco1[deco2(fun1)()]()，即多层语法糖嵌套下，fn地址变了
+#被装饰函数
+def fun1():
+    return '好好学习，天天向上！！！'
 
+print(fun1())      #as111好好学习，天天向上！！！222sdsd
 
-
-
-
-
-
-
-
-
-
+##注意：多个装饰器下，离被装饰函数最近的装饰器先装饰，遵循有内到外的顺序
 
 
 
