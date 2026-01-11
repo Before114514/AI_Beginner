@@ -209,44 +209,112 @@ class girl(student):
 
 
 
-su = girl()
-su.hobby()     #I love sleeping!      子类重写方法后优先用子类方法
+# su = girl()
+# su.hobby()     #I love sleeping!      子类重写方法后优先用子类方法
 
 
+#########################################################################################
+
+####新式类写法
+# class A(object):   新式类继承了object(父类)，或者说object类的子类都是新式类；
+# 注意：object类是python为所有对象提供的基类（顶级父类），提供了一些内置属性方法，可用dir()查看
+# python所有的类都继承object类
 
 
+####多继承——子类可以拥有多个父类并继承所有父类的属性和方法
+class Father(object):                    #父类一
+    def money(self):
+        print('财产要被继承！')
+
+class Mother(object):                    #父类二
+    def apperance(self):
+        print('美貌要被继承！')
+    def money(self):                     #若多个父类里存在同名属性或方法，则按照子类son(Father, Mother)就近原则，优先调用Father
+        print('100w要被继承！')
+
+class son(Father, Mother):               #子类
+    pass
+
+# jack = son()
+# jack.apperance()
+# jack.money()
+#
+# #注意：#若多个父类里存在同名属性或方法，则按照子类son(Father, Mother)就近原则，优先调用Father；若子类自身就有的方法与父类同名，则子类优先
+# # 可以使用内置方法__mro__查看子类继承的父类方法顺序
+# print(son.__mro__)  #(<class '__main__.son'>, <class '__main__.Father'>, <class '__main__.Mother'>, <class 'object'>)
 
 
+###多态——同名方法多个输出结果
+class Animal(object):
+    """父类一"""
+    def eat(self):
+        print('吃饭！！！')
+
+class Dog(Animal):
+    """子类一：Dog"""
+    def eat(self):
+        print('狗粮！')
 
 
+class Cat(Animal):
+    """子类二：Cat"""
+    def eat(self):
+        print('老鼠！')
+
+##多态性——一种调用方式，不同的结果（一个接口，多种实现）
+
+def test(obj):
+    obj.eat()
+#
+# ani = Animal()
+# dog = Dog()
+# cat = Cat()
+#
+# test(ani)
+# test(dog)
+# test(cat)
 
 
+###静态方法——与类无关，可被转化为函数使用
+#使用@staticmethod来进行修饰，静态方法没有self、cls参数限制
+#语法
+# class 类名：
+#     @staticmethod
+#     def 方法名(形参):
+#         方法体
+#调用格式
+# 类名.方法名(实参)
+# 对象名.方法名(实参)
+
+# class People(object):
+#     @staticmethod    #静态方法
+#     def study():
+#         print('人类爱学习')
+
+# People.study()         #人类爱学习
+#
+# wang = People()
+# wang.study()           #人类爱学习
 
 
+###类方法——内部可以访问类属性或调用其他类方法
+#使用装饰器@classmethod来标识类方法，其第一个参数必须是类对象，一般以cls作为第一参数
+##语法
+# class 类名：
+#     @classmethod
+#     def 方法名(cls,形参):
+#         方法体
 
+class Person(object):
+    name = 'aaa'
 
+    @classmethod    #类方法
+    def study(cls):
+        print('cls:',cls)          #cls: <class '__main__.Person'>
+        print('人类爱学习')
+        print(cls.name)            #aaa
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Person.study()
 
 
 
