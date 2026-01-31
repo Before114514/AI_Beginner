@@ -463,18 +463,18 @@ class A(object):
         print('这是__call__')
         print(self.name)
         pass
-a = A()
-a.name = 'aaa'
-print(callable(a))        #True
-print(a)
-a()                      #调用一个可调用实例对象，本质就是在调用它的__call__方法
-
-
-b = A()
-b.name = 'bbb'
-print(callable(b))
-print(b)
-b()
+# a = A()
+# a.name = 'aaa'
+# print(callable(a))        #True
+# print(a)
+# a()                      #调用一个可调用实例对象，本质就是在调用它的__call__方法
+#
+#
+# b = A()
+# b.name = 'bbb'
+# print(callable(b))
+# print(b)
+# b()
 
 
 
