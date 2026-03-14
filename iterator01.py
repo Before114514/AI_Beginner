@@ -118,19 +118,95 @@ class Myiterator(object):
         #终止条件，给出异常
         if self.num == 10:
             raise StopIteration('终止迭代！！！')
+
         self.num += 1
         return self.num
 
-mi = Myiterator()
-print(mi)                  #<__main__.Myiterator object at 0x000001FC72506D80>
-# print(next(mi))
-# print(mi.__next__())       #这里next()和__next__()效果等同
-for i in mi:
+# mi = Myiterator()
+# print(isinstance(mi,Iterable))           #True
+# print(mi)                  #<__main__.Myiterator object at 0x000001FC72506D80>
+# # print(next(mi))
+# # print(mi.__next__())       #这里next()和__next__()效果等同
+# for i in mi:
+#     print(i)
+
+
+
+########################################################
+
+###########   生成器   ##############
+#其本质上依然是迭代器，但是可以一边循环一边计算
+
+##1、生成器表达式
+#与列表推导式类似
+li = [i*5 for i in range(10)]
+# print(li)                            #[0, 5, 10, 15, 20, 25, 30, 35, 40, 45]
+
+#generator推导式
+gen = (i*5 for i in range(10))
+# print(gen)                             #<generator object <genexpr> at 0x00000207C88AECF0>
+# print(next(gen))                       #利用next()方法取值，需多次
+# for i in gen:                          #利用for循环取值
+#     print(i)
+
+
+
+
+##2、生成器函数
+#使用yield关键字的函数就是生成器函数
+###yield作用：
+# 1、类似于return，将指定值或多个值返还给调用者；
+# 2、yield语句每执行一次就返回一个结果，在每个结果中间挂起函数（位置指针），执行next()时再从挂起点继续往下执行（从哪里中断就从哪里启动）
+
+##例子：实现列表元素的动态增长
+###传统方法：
+# l1 = []
+# def test():
+#     global l1                #这里其实global声明全局变量是多余的，因为l1定义在函数作用域外部，本身就是全局变量
+#     l1.append(1)
+#     print(l1)
+#
+# test()                     #[1]
+# test()                     #[1, 1]
+
+
+###生成器函数方法
+# def gen():
+#     print('开始生成！')
+#     yield 1
+#     yield 2
+#     yield 3
+# gen01 = gen()
+# print(gen01)                         #<generator object gen at 0x000001DF22D31780>
+# print(gen01.__next__())              #1
+# print(next(gen01))                   #2
+
+
+def gen2(n):
+    l2 = []
+    # for i in range(n):
+    #     l2.append(i)
+    a = 0
+    while a < n:
+        l2.append(a)
+        yield a
+        a += 1
+
+    print(l2)
+
+# gen2(4)                             #[0, 1, 2, 3]
+print(gen2(5))                        #<generator object gen2 at 0x000001B3E5319220>
+for i in gen2(5):
     print(i)
 
 
 
+##总结：             可迭代对象iterable、迭代器iterator、生成器generator三者关系
+#可迭代对象:指实现python迭代协议，可通过for\in...等循环进行遍历的对象，诸如list\dict\str....
+#迭代器：可以记住遍历位置的对象，直观体现就是可以使用next()函数返回值，且迭代器只能往前不能后退，当遍历结束，next()会报出异常
+#生成器：特殊的迭代器，一般配合yield使用
 
+#可迭代对象包涵迭代器，迭代器又包涵生成器！！！！
 
 
 

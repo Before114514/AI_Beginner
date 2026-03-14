@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="696a3bd1-08e3-4ae4-b469-f02e6d685252" name="更改" comment="syntax_file_operation">
-      <change afterPath="$PROJECT_DIR$/iterator01.py" afterDir="false" />
+    <list default="true" id="696a3bd1-08e3-4ae4-b469-f02e6d685252" name="更改" comment="syntax_Iterator">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/iterator01.py" beforeDir="false" afterPath="$PROJECT_DIR$/iterator01.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,28 +61,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.__init__.executor": "Run",
-    "Python.class_stu.executor": "Run",
-    "Python.iterator01.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.mod2.executor": "Run",
-    "Python.str1.executor": "Run",
-    "Python.str2.executor": "Run",
-    "Python.txt_stu.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "advanced__study",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.language.and.region",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.__init__.executor&quot;: &quot;Run&quot;,
+    &quot;Python.class_stu.executor&quot;: &quot;Run&quot;,
+    &quot;Python.iterator01.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mod2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.str1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.str2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.txt_stu.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;advanced__study&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.language.and.region&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Python.iterator01">
     <configuration name="iterator01" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="py_test1" />
@@ -260,7 +260,8 @@
       <workItem from="1768095062436" duration="5227000" />
       <workItem from="1768617681336" duration="16883000" />
       <workItem from="1769822544745" duration="11299000" />
-      <workItem from="1770447797567" duration="6436000" />
+      <workItem from="1770447797567" duration="6731000" />
+      <workItem from="1773452948466" duration="4290000" />
     </task>
     <task id="LOCAL-00001" summary="syntax_name">
       <option name="closed" value="true" />
@@ -438,7 +439,15 @@
       <option name="project" value="LOCAL" />
       <updated>1768637301499</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="syntax_Iterator">
+      <option name="closed" value="true" />
+      <created>1770457701580</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1770457701580</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -490,7 +499,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="syntax_name3_print()" />
     <MESSAGE value="syntax_name3（输出函数）" />
     <MESSAGE value="syntax_name2_beginning" />
     <MESSAGE value="syntax_name3_print()" />
@@ -515,7 +523,8 @@
     <MESSAGE value="syntax_class&amp;object_01" />
     <MESSAGE value="syntax_class&amp;object_03" />
     <MESSAGE value="syntax_class&amp;object_04" />
-    <option name="LAST_COMMIT_MESSAGE" value="syntax_class&amp;object_04" />
+    <MESSAGE value="syntax_Iterator" />
+    <option name="LAST_COMMIT_MESSAGE" value="syntax_Iterator" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/py_test1$str2.coverage" NAME="str2 Coverage Results" MODIFIED="1766804857480" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
@@ -524,7 +533,7 @@
     <SUITE FILE_PATH="coverage/py_test1$txt_stu.coverage" NAME="txt_stu Coverage Results" MODIFIED="1769836050441" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/py_test1$mod2.coverage" NAME="mod2 Coverage Results" MODIFIED="1764985989683" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/py_test1$str1.coverage" NAME="str1 Coverage Results" MODIFIED="1766804866280" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/py_test1$iterator01.coverage" NAME="iterator01 Coverage Results" MODIFIED="1770457335196" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/py_test1$iterator01.coverage" NAME="iterator01 Coverage Results" MODIFIED="1773456487051" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/py_test1$class_stu.coverage" NAME="class_stu Coverage Results" MODIFIED="1768637282599" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
