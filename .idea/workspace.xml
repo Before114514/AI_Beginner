@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="696a3bd1-08e3-4ae4-b469-f02e6d685252" name="更改" comment="syntax_Generator">
-      <change afterPath="$PROJECT_DIR$/str3.py" afterDir="false" />
+    <list default="true" id="696a3bd1-08e3-4ae4-b469-f02e6d685252" name="更改" comment="syntax_Thread">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -75,6 +74,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "advanced__study",
+    "last_opened_file_path": "E:/py_library/py_test1",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -263,7 +263,10 @@
       <workItem from="1769822544745" duration="11299000" />
       <workItem from="1770447797567" duration="6731000" />
       <workItem from="1773452948466" duration="4518000" />
-      <workItem from="1774871321390" duration="2986000" />
+      <workItem from="1774871321390" duration="3366000" />
+      <workItem from="1775477898956" duration="628000" />
+      <workItem from="1775570441964" duration="3355000" />
+      <workItem from="1777566508523" duration="59000" />
     </task>
     <task id="LOCAL-00001" summary="syntax_name">
       <option name="closed" value="true" />
@@ -457,7 +460,15 @@
       <option name="project" value="LOCAL" />
       <updated>1773457393448</updated>
     </task>
-    <option name="localTasksCounter" value="25" />
+    <task id="LOCAL-00025" summary="syntax_Thread">
+      <option name="closed" value="true" />
+      <created>1774874714769</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1774874714769</updated>
+    </task>
+    <option name="localTasksCounter" value="26" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -509,7 +520,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="syntax_name2_beginning" />
     <MESSAGE value="syntax_name3_print()" />
     <MESSAGE value="syntax_name3_variate&amp;operation" />
     <MESSAGE value="syntax_name3_variate&amp;operation" />
@@ -534,10 +544,11 @@
     <MESSAGE value="syntax_class&amp;object_04" />
     <MESSAGE value="syntax_Iterator" />
     <MESSAGE value="syntax_Generator" />
-    <option name="LAST_COMMIT_MESSAGE" value="syntax_Generator" />
+    <MESSAGE value="syntax_Thread" />
+    <option name="LAST_COMMIT_MESSAGE" value="syntax_Thread" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/py_test1$str3.coverage" NAME="str3 Coverage Results" MODIFIED="1774874037192" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/py_test1$str3.coverage" NAME="str3 Coverage Results" MODIFIED="1774874570913" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/py_test1$str2.coverage" NAME="str2 Coverage Results" MODIFIED="1766804857480" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/py_test1$main.coverage" NAME="main Coverage Results" MODIFIED="1762945069693" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/py_test1$__init__.coverage" NAME="__init__ Coverage Results" MODIFIED="1764992458100" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/py_test2" />
